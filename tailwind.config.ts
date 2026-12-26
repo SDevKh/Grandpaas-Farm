@@ -66,9 +66,10 @@ export default {
         }
       },
       fontFamily: {
-        mono: ['JetBrains Mono', 'monospace'],
+        mono: ['Space Mono', 'JetBrains Mono', 'monospace'],
         sans: ['DM Sans', 'sans-serif'],
         serif: ['Fraunces', 'Georgia', 'serif'],
+        display: ['Oswald', 'sans-serif'],
       },
       borderRadius: {
         lg: 'calc(var(--radius) + 2px)',

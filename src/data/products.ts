@@ -13,6 +13,7 @@ export interface Product {
   description: string;
   origin: string;
   ingredients: string;
+  cardBg: string;
   features: string[];
 }
 
@@ -33,6 +34,7 @@ export const products: Product[] = [
       'Sun-dried and stone-ground from single-origin organic sugarcane juice simmered slowly in cast-iron kadais. Dissolves effortlessly in chai, coffee, smoothies, and everyday baking.',
     origin: 'Kolhapur, Maharashtra',
     ingredients: '100% Certified Organic Sugarcane Juice (Unrefined, Zero Sulphur)',
+    cardBg: '#FDF3DF',
     features: [
       'Zero chemicals, zero bleach, zero preservatives',
       'Rich in natural iron, magnesium, and potassium',
@@ -56,6 +58,7 @@ export const products: Product[] = [
       'Hand-poured into wooden moulds using Grandpa’s 40-year-old farm recipe. Deep caramel aroma with a soft, fudgy bite—ideal for winter warmth, traditional sweets, and post-meal digestion.',
     origin: 'Mandya, Karnataka',
     ingredients: '100% Pure Unrefined Sugarcane Juice, Clarified with Wild Okra Mucilage',
+    cardBg: '#FBEAE2',
     features: [
       'Clarified naturally using wild bhindi (okra) sap',
       'No artificial colour or lime-bleaching agents',
@@ -79,6 +82,7 @@ export const products: Product[] = [
       'Bite-sized golden jaggery cubes infused with sun-dried heirloom ginger, crushed holy basil (tulsi), and a hint of Tellicherry black pepper. Crafted for soothing throats and after-meal warmth.',
     origin: 'Kolhapur & Wayanad Spice Farms',
     ingredients: 'Organic Sugarcane Jaggery, Dried Ginger (Saunth), Krishna Tulsi, Black Pepper',
+    cardBg: '#E9F2E8',
     features: [
       'Ready-to-eat bite-sized cubes',
       'Made with real sun-dried ginger & whole tulsi leaves',
@@ -102,6 +106,7 @@ export const products: Product[] = [
       'Crunchy Girnar-grown peanuts folded into molten organic jaggery and hand-rolled on marble slabs. A wholesome, protein-rich snack without corn syrup or refined glucose.',
     origin: 'Rajkot, Gujarat',
     ingredients: '60% Roasted Bold Peanuts, 40% Organic Sugarcane Jaggery, Pure A2 Ghee',
+    cardBg: '#FCEFE0',
     features: [
       '60% roasted bold peanuts for real crunch',
       'Zero liquid glucose, zero maida, zero palm oil',
@@ -125,6 +130,7 @@ export const products: Product[] = [
       'Harvested from wild palmyra palm blossoms in southern Tamil Nadu and gently reduced to a deep, smoky-caramel powder. Prized for its minerals and gentler glycemic profile.',
     origin: 'Tirunelveli, Tamil Nadu',
     ingredients: '100% Pure Palmyra Palm Nectar (Unrefined)',
+    cardBg: '#E5F2F3',
     features: [
       'Naturally lower glycemic index than cane sugar',
       'Deep, roasted-caramel flavour for filter coffee & payasam',
@@ -148,6 +154,7 @@ export const products: Product[] = [
       'Unpolished white and black sesame seeds slow-toasted in A2 cow ghee and bound with warm organic jaggery and green cardamom. Calcium-rich, festive, and deeply nourishing.',
     origin: 'Satara, Maharashtra',
     ingredients: 'Unpolished Sesame Seeds, Organic Jaggery, A2 Cow Ghee, Green Cardamom',
+    cardBg: '#F3ECE6',
     features: [
       'Rich source of natural calcium & healthy fats',
       'Hand-rolled in small batches using A2 ghee',
